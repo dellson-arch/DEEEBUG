@@ -2,7 +2,7 @@ import { useHabit } from "../context/HabitContext";
 import HabitItem from "./HabitItem";
 
 const HabitList = () => {
-  const { habits, showAll, setShowAll } = useHabit();
+  const { habits, showAll } = useHabit();
 
   const today = new Date().toISOString().split("T")[0];
 
